@@ -1,0 +1,402 @@
+Candidate references are not live verified. Images show after answering; missing files are hidden. Review source and licence before redistribution.
+c2-compare-1 : Differences between simple animal and plant cells (en).svg
+c2-compare-2 : Differences between simple animal and plant cells (en).svg
+c2-compare-3 : Differences between simple animal and plant cells (en).svg
+c2-compare-4 : Differences between simple animal and plant cells (en).svg
+c2-compare-5 : Differences between simple animal and plant cells (en).svg
+c2-compare-6 : Differences between simple animal and plant cells (en).svg
+c2-compare-8 : Differences between simple animal and plant cells (en).svg
+c2-compare-7 : Simple diagram of animal cell (en).svg
+c2-bacteria-1 : Simple diagram of bacterium (en).svg
+c2-bacteria-2 : Simple diagram of bacterium (en).svg
+c2-bacteria-3 : Simple diagram of bacterium (en).svg
+c2-bacteria-4 : Simple diagram of bacterium (en).svg
+c2-bacteria-5 : Simple diagram of bacterium (en).svg
+c2-bacteria-6 : Simple diagram of bacterium (en).svg
+c9-heart-1 : Diagram of the human heart.svg
+c9-heart-2 : Diagram of the human heart.svg
+c9-heart-3 : Diagram of the human heart.svg
+c9-heart-4 : Diagram of the human heart.svg
+c9-heart-5 : Diagram of the human heart.svg
+c9-heart-6 : Diagram of the human heart.svg
+c9-heart-7 : Diagram of the human heart.svg
+c9-heart-8 : Diagram of the human heart.svg
+c13-urinary-1 : Urinary system.svg
+c13-urinary-2 : Urinary system.svg
+c13-urinary-3 : Urinary system.svg
+c13-urinary-4 : Urinary system.svg
+c13-urinary-5 : Urinary system.svg
+c13-urinary-6 : Urinary system.svg
+c13-urinary-7 : Urinary system.svg
+c13-urinary-8 : Urinary system.svg
+c16-division-6 : Meiosis Stages.svg
+animals-1 : Insect anatomy diagram.svg
+animals-2 : Insect anatomy diagram.svg
+animals-3 : Insect anatomy diagram.svg
+animals-4 : Insect anatomy diagram.svg
+animals-5 : Insect anatomy diagram.svg
+animals-6 : Insect anatomy diagram.svg
+animals-7 : Insect anatomy diagram.svg
+animals-8 : Insect anatomy diagram.svg
+plants-1 : Fern life cycle.svg
+plants-2 : Fern life cycle.svg
+plants-3 : Fern life cycle.svg
+plants-4 : Fern life cycle.svg
+plants-5 : Fern life cycle.svg
+plants-6 : Fern life cycle.svg
+plants-7 : Fern life cycle.svg
+plants-8 : Fern life cycle.svg
+c2-structures-1 : Simple diagram of animal cell (en).svg
+c2-structures-2 : Simple diagram of animal cell (en).svg
+c2-structures-3 : Simple diagram of animal cell (en).svg
+c2-structures-4 : Simple diagram of animal cell (en).svg
+c2-structures-5 : Simple diagram of animal cell (en).svg
+c2-structures-6 : Simple diagram of animal cell (en).svg
+c2-structures-7 : Simple diagram of animal cell (en).svg
+c2-structures-8 : Simple diagram of animal cell (en).svg
+c2-specialised-3 : Red Blood Cells.jpg
+c2-specialised-4 : Root hair cell.svg
+c2-specialised-6 : Sperm-egg.jpg
+c2-specialised-7 : Leaf Tissue Structure.svg
+c3-diffusion-1 : Diffusion.svg
+c3-diffusion-2 : Diffusion.svg
+c3-diffusion-3 : Diffusion.svg
+c3-diffusion-4 : Diffusion.svg
+c3-diffusion-5 : Diffusion.svg
+c3-diffusion-6 : Diffusion.svg
+c3-diffusion-7 : Diffusion.svg
+c3-diffusion-8 : Diffusion.svg
+c3-osmosis-1 : Osmosis diagram.svg
+c3-osmosis-2 : Osmosis diagram.svg
+c3-osmosis-3 : Osmosis diagram.svg
+c3-osmosis-4 : Osmosis diagram.svg
+c3-osmosis-5 : Osmosis diagram.svg
+c3-osmosis-6 : Osmosis diagram.svg
+c3-osmosis-7 : Osmosis diagram.svg
+c3-osmosis-8 : Osmosis diagram.svg
+c3-cell-effects-1 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-2 : Turgor pressure on plant cells diagram.svg, Osmotic pressure on blood cells diagram.svg
+c3-cell-effects-3 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-4 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-5 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-6 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-7 : Turgor pressure on plant cells diagram.svg
+c3-cell-effects-8 : Turgor pressure on plant cells diagram.svg
+c3-active-1 : Scheme sodium-potassium pump-en.svg
+c3-active-2 : Scheme sodium-potassium pump-en.svg
+c3-active-3 : Scheme sodium-potassium pump-en.svg
+c3-active-4 : Scheme sodium-potassium pump-en.svg
+c3-active-5 : Scheme sodium-potassium pump-en.svg
+c3-active-6 : Scheme sodium-potassium pump-en.svg
+c3-active-7 : Scheme sodium-potassium pump-en.svg
+c3-active-8 : Scheme sodium-potassium pump-en.svg
+c4-carbs-1 : Alpha-D-glucose.svg
+c4-carbs-2 : Alpha-D-glucose.svg
+c4-carbs-3 : Alpha-D-glucose.svg
+c4-carbs-4 : Alpha-D-glucose.svg
+c4-carbs-5 : Alpha-D-glucose.svg
+c4-carbs-6 : Alpha-D-glucose.svg
+c4-carbs-7 : Alpha-D-glucose.svg
+c4-carbs-8 : Alpha-D-glucose.svg
+c4-lipids-proteins-1 : Triglyceride.svg
+c4-lipids-proteins-2 : Triglyceride.svg
+c4-lipids-proteins-3 : Triglyceride.svg
+c4-lipids-proteins-4 : Triglyceride.svg
+c4-lipids-proteins-5 : Triglyceride.svg
+c4-lipids-proteins-6 : Triglyceride.svg
+c4-lipids-proteins-7 : Triglyceride.svg
+c4-lipids-proteins-8 : Triglyceride.svg
+c4-dna-1 : DNA double helix horizontal.png
+c4-dna-2 : DNA double helix horizontal.png
+c4-dna-3 : DNA double helix horizontal.png
+c4-dna-4 : DNA double helix horizontal.png
+c4-dna-5 : DNA double helix horizontal.png
+c4-dna-6 : DNA double helix horizontal.png
+c4-dna-7 : DNA double helix horizontal.png
+c4-dna-8 : DNA double helix horizontal.png
+c5-lock-key-1 : Enzyme mechanism.svg
+c5-lock-key-2 : Enzyme mechanism.svg
+c5-lock-key-3 : Enzyme mechanism.svg
+c5-lock-key-4 : Enzyme mechanism.svg
+c5-lock-key-5 : Enzyme mechanism.svg
+c5-lock-key-6 : Enzyme mechanism.svg
+c5-lock-key-7 : Enzyme mechanism.svg
+c5-lock-key-8 : Enzyme mechanism.svg
+c6-photosynthesis-1 : Photosynthesis en.svg
+c6-photosynthesis-2 : Photosynthesis en.svg
+c6-photosynthesis-3 : Photosynthesis en.svg
+c6-photosynthesis-4 : Photosynthesis en.svg
+c6-photosynthesis-5 : Photosynthesis en.svg
+c6-photosynthesis-6 : Photosynthesis en.svg
+c6-photosynthesis-7 : Photosynthesis en.svg
+c6-photosynthesis-8 : Photosynthesis en.svg
+c6-leaf-1 : Leaf Tissue Structure.svg
+c6-leaf-2 : Leaf Tissue Structure.svg
+c6-leaf-3 : Leaf Tissue Structure.svg
+c6-leaf-4 : Leaf Tissue Structure.svg
+c6-leaf-5 : Leaf Tissue Structure.svg
+c6-leaf-6 : Leaf Tissue Structure.svg
+c6-leaf-7 : Leaf Tissue Structure.svg
+c6-leaf-8 : Leaf Tissue Structure.svg
+c7-canal-1 : Digestive system diagram en.svg
+c7-canal-2 : Digestive system diagram en.svg
+c7-canal-3 : Digestive system diagram en.svg
+c7-canal-4 : Digestive system diagram en.svg
+c7-canal-5 : Digestive system diagram en.svg
+c7-canal-6 : Digestive system diagram en.svg
+c7-canal-7 : Digestive system diagram en.svg
+c7-canal-8 : Digestive system diagram en.svg
+c7-teeth-1 : Human teeth diagram.svg
+c7-teeth-2 : Human teeth diagram.svg
+c7-teeth-3 : Human teeth diagram.svg
+c7-teeth-4 : Human teeth diagram.svg
+c7-teeth-5 : Human teeth diagram.svg
+c7-teeth-6 : Human teeth diagram.svg
+c7-teeth-7 : Human teeth diagram.svg
+c7-teeth-8 : Human teeth diagram.svg
+c7-absorb-1 : Illu small intestine.jpg
+c7-absorb-2 : Illu small intestine.jpg
+c7-absorb-3 : Illu small intestine.jpg
+c7-absorb-4 : Illu small intestine.jpg
+c7-absorb-5 : Illu small intestine.jpg
+c7-absorb-6 : Illu small intestine.jpg
+c7-absorb-7 : Illu small intestine.jpg
+c7-absorb-8 : Illu small intestine.jpg
+c8-xylem-1 : Xylem and phloem.svg
+c8-xylem-2 : Xylem and phloem.svg
+c8-xylem-3 : Xylem and phloem.svg
+c8-xylem-4 : Xylem and phloem.svg
+c8-xylem-5 : Xylem and phloem.svg
+c8-xylem-6 : Xylem and phloem.svg
+c8-xylem-7 : Xylem and phloem.svg
+c8-xylem-8 : Xylem and phloem.svg
+c8-phloem-1 : Xylem and phloem.svg
+c8-phloem-2 : Xylem and phloem.svg
+c8-phloem-3 : Xylem and phloem.svg
+c8-phloem-4 : Xylem and phloem.svg
+c8-phloem-5 : Xylem and phloem.svg
+c8-phloem-6 : Xylem and phloem.svg
+c8-phloem-7 : Xylem and phloem.svg
+c8-phloem-8 : Xylem and phloem.svg
+c8-water-1 : Transpiration Overview.svg
+c8-water-2 : Transpiration Overview.svg
+c8-water-3 : Transpiration Overview.svg
+c8-water-4 : Transpiration Overview.svg
+c8-water-5 : Transpiration Overview.svg
+c8-water-6 : Transpiration Overview.svg
+c8-water-7 : Transpiration Overview.svg
+c8-water-8 : Transpiration Overview.svg
+c8-translocation-1 : Phloem translocation.svg
+c8-translocation-2 : Phloem translocation.svg
+c8-translocation-3 : Phloem translocation.svg
+c8-translocation-4 : Phloem translocation.svg
+c8-translocation-5 : Phloem translocation.svg
+c8-translocation-6 : Phloem translocation.svg
+c8-translocation-7 : Phloem translocation.svg
+c8-translocation-8 : Phloem translocation.svg
+c8-practical-1 : Potometer.svg
+c8-practical-2 : Potometer.svg
+c8-practical-3 : Potometer.svg
+c8-practical-4 : Potometer.svg
+c8-practical-5 : Potometer.svg
+c8-practical-6 : Potometer.svg
+c8-practical-7 : Potometer.svg
+c8-practical-8 : Potometer.svg
+c9-circuits-1 : Circulatory System en.svg
+c9-circuits-2 : Circulatory System en.svg
+c9-circuits-3 : Circulatory System en.svg
+c9-circuits-4 : Circulatory System en.svg
+c9-circuits-5 : Circulatory System en.svg
+c9-circuits-6 : Circulatory System en.svg
+c9-circuits-7 : Circulatory System en.svg
+c9-circuits-8 : Circulatory System en.svg
+c9-chd-1 : Atherosclerosis diagram.png
+c9-chd-2 : Atherosclerosis diagram.png
+c9-chd-3 : Atherosclerosis diagram.png
+c9-chd-4 : Atherosclerosis diagram.png
+c9-chd-5 : Atherosclerosis diagram.png
+c9-chd-6 : Atherosclerosis diagram.png
+c9-chd-7 : Atherosclerosis diagram.png
+c9-chd-8 : Atherosclerosis diagram.png
+c9-vessels-1 : Artery and vein.svg
+c9-vessels-2 : Artery and vein.svg
+c9-vessels-3 : Artery and vein.svg
+c9-vessels-4 : Artery and vein.svg
+c9-vessels-5 : Artery and vein.svg
+c9-vessels-6 : Artery and vein.svg
+c9-vessels-7 : Artery and vein.svg
+c9-vessels-8 : Artery and vein.svg
+c9-blood-1 : Red Blood Cells.jpg
+c9-blood-2 : Red Blood Cells.jpg
+c9-blood-3 : Red Blood Cells.jpg
+c9-blood-4 : Red Blood Cells.jpg
+c9-blood-5 : Red Blood Cells.jpg
+c9-blood-6 : Red Blood Cells.jpg
+c9-blood-7 : Red Blood Cells.jpg
+c9-blood-8 : Red Blood Cells.jpg
+c9-clotting-1 : Blood clot diagram.svg
+c9-clotting-2 : Blood clot diagram.svg
+c9-clotting-3 : Blood clot diagram.svg
+c9-clotting-4 : Blood clot diagram.svg
+c9-clotting-5 : Blood clot diagram.svg
+c9-clotting-6 : Blood clot diagram.svg
+c9-clotting-7 : Blood clot diagram.svg
+c9-clotting-8 : Blood clot diagram.svg
+c10-response-1 : Phagocytosis.svg
+c10-response-2 : Phagocytosis.svg
+c10-response-3 : Phagocytosis.svg
+c10-response-4 : Phagocytosis.svg
+c10-response-5 : Phagocytosis.svg
+c10-response-6 : Phagocytosis.svg
+c10-response-7 : Phagocytosis.svg
+c10-response-8 : Phagocytosis.svg
+c10-cholera-1 : Vibrio cholerae.jpg
+c11-alveoli-1 : Alveoli diagram.png
+c11-alveoli-2 : Alveoli diagram.png
+c11-alveoli-3 : Alveoli diagram.png
+c11-alveoli-4 : Alveoli diagram.png
+c11-alveoli-5 : Alveoli diagram.png
+c11-alveoli-6 : Alveoli diagram.png
+c11-alveoli-7 : Alveoli diagram.png
+c11-alveoli-8 : Alveoli diagram.png
+c11-ventilation-1 : Breathing.svg
+c11-ventilation-2 : Breathing.svg
+c11-ventilation-3 : Breathing.svg
+c11-ventilation-4 : Breathing.svg
+c11-ventilation-5 : Breathing.svg
+c11-ventilation-6 : Breathing.svg
+c11-ventilation-7 : Breathing.svg
+c11-ventilation-8 : Breathing.svg
+c12-neurones-2 : Neuron Hand-tuned.svg
+c12-neurones-3 : Neuron Hand-tuned.svg
+c12-reflex-1 : Reflex arc.svg
+c12-reflex-2 : Reflex arc.svg
+c12-reflex-3 : Reflex arc.svg
+c12-reflex-4 : Reflex arc.svg
+c12-reflex-5 : Reflex arc.svg
+c12-reflex-6 : Reflex arc.svg
+c12-reflex-7 : Reflex arc.svg
+c12-reflex-8 : Reflex arc.svg
+c12-eye-1 : Schematic diagram of the human eye en.svg
+c12-eye-2 : Schematic diagram of the human eye en.svg
+c12-eye-3 : Schematic diagram of the human eye en.svg
+c12-eye-4 : Schematic diagram of the human eye en.svg
+c12-eye-5 : Schematic diagram of the human eye en.svg
+c12-eye-6 : Schematic diagram of the human eye en.svg
+c12-eye-7 : Schematic diagram of the human eye en.svg
+c12-eye-8 : Schematic diagram of the human eye en.svg
+c12-tropisms-1 : Phototropism.svg
+c12-tropisms-2 : Phototropism.svg
+c12-tropisms-3 : Phototropism.svg
+c12-tropisms-4 : Phototropism.svg
+c12-tropisms-5 : Phototropism.svg
+c12-tropisms-6 : Phototropism.svg
+c12-tropisms-7 : Phototropism.svg
+c12-tropisms-8 : Phototropism.svg
+c13-nephron-1 : Nephron diagram.svg
+c13-nephron-2 : Nephron diagram.svg
+c13-nephron-3 : Nephron diagram.svg
+c13-nephron-4 : Nephron diagram.svg
+c13-nephron-5 : Nephron diagram.svg
+c13-nephron-6 : Nephron diagram.svg
+c13-nephron-7 : Nephron diagram.svg
+c13-nephron-8 : Nephron diagram.svg
+c13-glucose-1 : Glucose homeostasis.svg
+c13-glucose-2 : Glucose homeostasis.svg
+c13-glucose-3 : Glucose homeostasis.svg
+c13-glucose-4 : Glucose homeostasis.svg
+c13-glucose-5 : Glucose homeostasis.svg
+c13-glucose-6 : Glucose homeostasis.svg
+c13-glucose-7 : Glucose homeostasis.svg
+c13-glucose-8 : Glucose homeostasis.svg
+c14-flower-1 : Mature flower diagram.svg
+c14-flower-2 : Mature flower diagram.svg
+c14-flower-3 : Mature flower diagram.svg
+c14-flower-4 : Mature flower diagram.svg
+c14-flower-5 : Mature flower diagram.svg
+c14-flower-6 : Mature flower diagram.svg
+c14-flower-7 : Mature flower diagram.svg
+c14-flower-8 : Mature flower diagram.svg
+c14-fertilisation-2 : Pollen tube.svg
+c14-fertilisation-4 : Pollen tube.svg
+c14-fertilisation-7 : Pollen tube.svg
+c14-fertilisation-8 : Pollen tube.svg
+c14-germination-1 : Seed germination.svg
+c14-germination-2 : Seed germination.svg
+c14-germination-3 : Seed germination.svg
+c14-germination-4 : Seed germination.svg
+c14-germination-5 : Seed germination.svg
+c14-germination-6 : Seed germination.svg
+c14-germination-7 : Seed germination.svg
+c14-germination-8 : Seed germination.svg
+c15-anatomy-1 : Male reproductive system lateral nolabel.png
+c15-anatomy-2 : Male reproductive system lateral nolabel.png
+c15-anatomy-3 : Male reproductive system lateral nolabel.png
+c15-anatomy-5 : Male reproductive system lateral nolabel.png, Female reproductive system lateral nolabel.png
+c15-anatomy-6 : Male reproductive system lateral nolabel.png
+c15-anatomy-7 : Male reproductive system lateral nolabel.png
+c15-anatomy-8 : Male reproductive system lateral nolabel.png, Female reproductive system lateral nolabel.png
+c15-anatomy-4 : Female reproductive system lateral nolabel.png
+c15-fertilisation-1 : Female reproductive system lateral nolabel.png
+c15-gametes-1 : Sperm-egg.jpg
+c15-gametes-2 : Sperm-egg.jpg
+c15-gametes-3 : Sperm-egg.jpg
+c15-gametes-4 : Sperm-egg.jpg
+c15-gametes-5 : Sperm-egg.jpg
+c15-gametes-6 : Sperm-egg.jpg
+c15-gametes-7 : Sperm-egg.jpg
+c15-gametes-8 : Sperm-egg.jpg
+c15-placenta-1 : Placenta.svg
+c15-placenta-2 : Placenta.svg
+c15-placenta-3 : Placenta.svg
+c15-placenta-4 : Placenta.svg
+c15-placenta-5 : Placenta.svg
+c15-placenta-6 : Placenta.svg
+c15-placenta-7 : Placenta.svg
+c15-placenta-8 : Placenta.svg
+c15-cycle-1 : MenstrualCycle2 en.svg
+c15-cycle-2 : MenstrualCycle2 en.svg
+c15-cycle-3 : MenstrualCycle2 en.svg
+c15-cycle-4 : MenstrualCycle2 en.svg
+c15-cycle-5 : MenstrualCycle2 en.svg
+c15-cycle-6 : MenstrualCycle2 en.svg
+c15-cycle-7 : MenstrualCycle2 en.svg
+c15-cycle-8 : MenstrualCycle2 en.svg
+c15-hiv-1 : HIV virion structure.svg
+c15-hiv-2 : HIV virion structure.svg
+c15-hiv-3 : HIV virion structure.svg
+c15-hiv-4 : HIV virion structure.svg
+c15-hiv-5 : HIV virion structure.svg
+c15-hiv-6 : HIV virion structure.svg
+c15-hiv-7 : HIV virion structure.svg
+c15-hiv-8 : HIV virion structure.svg
+c16-division-1 : Meiosis Stages.svg, Mitosis diagram.jpg
+c16-division-4 : Meiosis Stages.svg, Mitosis diagram.jpg
+c16-division-5 : Meiosis Stages.svg, Mitosis diagram.jpg
+c16-division-8 : Meiosis Stages.svg, Mitosis diagram.jpg
+c16-division-2 : Mitosis diagram.jpg
+c16-division-3 : Mitosis diagram.jpg
+c16-division-7 : Mitosis diagram.jpg
+c16-crosses-1 : Punnett square mendel flowers.svg
+c16-crosses-2 : Punnett square mendel flowers.svg
+c16-crosses-3 : Punnett square mendel flowers.svg
+c16-crosses-4 : Punnett square mendel flowers.svg
+c16-crosses-5 : Punnett square mendel flowers.svg
+c16-crosses-6 : Punnett square mendel flowers.svg
+c16-crosses-7 : Punnett square mendel flowers.svg
+c16-crosses-8 : Punnett square mendel flowers.svg
+c16-protein-1 : Protein synthesis.svg
+c16-protein-2 : Protein synthesis.svg
+c16-protein-3 : Protein synthesis.svg
+c16-protein-4 : Protein synthesis.svg
+c16-protein-5 : Protein synthesis.svg
+c16-protein-6 : Protein synthesis.svg
+c16-protein-7 : Protein synthesis.svg
+c16-protein-8 : Protein synthesis.svg
+c17-examples-1 : Antibiotic resistance.svg
+c17-examples-3 : Antibiotic resistance.svg
+c17-examples-5 : Antibiotic resistance.svg, Biston betularia and carbonaria.jpg
+c17-examples-7 : Antibiotic resistance.svg
+c17-examples-8 : Antibiotic resistance.svg
+c17-examples-4 : Biston betularia and carbonaria.jpg
+c17-examples-6 : Biston betularia and carbonaria.jpg

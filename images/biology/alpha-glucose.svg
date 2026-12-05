@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="464" viewBox="0 0 820 464" role="img" aria-labelledby="title description">
+  <title id="title">Alpha-D-glucose ring</title>
+  <desc id="description">A Haworth projection of alpha-D-glucopyranose, showing the C1 hydroxyl below the ring and the C5 hydroxymethyl group above it. Hydrogens at the ring carbons are omitted.</desc>
+  <rect width="820" height="464" rx="18" fill="#f5fbf5"/>
+  <g font-family="Arial, sans-serif" fill="#163b33">
+    <text x="410" y="52" text-anchor="middle" font-size="34" font-weight="700">α-D-glucose</text>
+    <text x="680" y="108" text-anchor="middle" font-size="22">Monosaccharide</text>
+    <text x="680" y="136" text-anchor="middle" font-size="22">C₆H₁₂O₆</text>
+    <path d="M242 228 322 147H472M506 156 580 228 510 309H309L242 228" fill="none" stroke="#246753" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M309 309H510L580 228" fill="none" stroke="#246753" stroke-width="8" stroke-linecap="round"/>
+    <path d="M322 147V111M242 228V270M309 309V258M510 309V352M580 228V270"
+          fill="none" stroke="#246753" stroke-width="4" stroke-linecap="round"/>
+    <g font-size="24" font-weight="700">
+      <text x="486" y="154" text-anchor="middle">O</text>
+      <text x="322" y="106" text-anchor="middle">CH₂OH</text>
+      <text x="242" y="295" text-anchor="middle">OH</text>
+      <text x="309" y="249" text-anchor="middle">OH</text>
+      <text x="510" y="379" text-anchor="middle">OH</text>
+      <text x="580" y="295" text-anchor="middle" fill="#a34c31">OH</text>
+    </g>
+    <text x="605" y="214" font-size="20" fill="#a34c31">C1</text>
+    <g font-size="18" fill="#356556">
+      <text x="285" y="154">C5</text><text x="205" y="224">C4</text>
+      <text x="276" y="337">C3</text><text x="533" y="336">C2</text>
+    </g>
+    <text x="410" y="414" text-anchor="middle" font-size="20">In α-D-glucose, C1’s OH and the CH₂OH group point to opposite sides.</text>
+    <text x="410" y="442" text-anchor="middle" font-size="17">H atoms on the ring carbons are omitted.</text>
+  </g>
+</svg>

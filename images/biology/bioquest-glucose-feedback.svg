@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="555" viewBox="0 0 880 555" role="img" aria-labelledby="title desc">
+<title id="title">Control of blood glucose</title>
+<desc id="desc">Two negative-feedback sequences show insulin lowering elevated blood glucose and glucagon raising low blood glucose, with liver glycogen storage and breakdown labelled.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path fill="#31564b" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<rect width="880" height="555" fill="#f5f7f1"/>
+<g font-family="system-ui, sans-serif" fill="#183a31">
+<text x="38" y="53" font-size="29" font-weight="700">Control of blood glucose</text>
+
+<path d="M38 80h804" stroke="#c4d4c8"/>
+<g font-size="17" font-weight="700">
+  <text x="38" y="119" fill="#2a6459">WHEN BLOOD GLUCOSE IS HIGH</text>
+  <text x="38" y="317" fill="#87552c">WHEN BLOOD GLUCOSE IS LOW</text>
+</g>
+<g stroke-width="1.5" stroke-linejoin="round">
+  <path d="M38 146q0-8 8-8h134q8 0 8 8v110q0 8-8 8H46q-8 0-8-8zM232 146q0-8 8-8h150q8 0 8 8v110q0 8-8 8H240q-8 0-8-8zM442 146q0-8 8-8h176q8 0 8 8v110q0 8-8 8H450q-8 0-8-8zM678 146q0-8 8-8h148q8 0 8 8v110q0 8-8 8H686q-8 0-8-8z" fill="#e1efe8" stroke="#8eb9a7"/>
+  <path d="M38 344q0-8 8-8h134q8 0 8 8v110q0 8-8 8H46q-8 0-8-8zM232 344q0-8 8-8h150q8 0 8 8v110q0 8-8 8H240q-8 0-8-8zM442 344q0-8 8-8h176q8 0 8 8v110q0 8-8 8H450q-8 0-8-8zM678 344q0-8 8-8h148q8 0 8 8v110q0 8-8 8H686q-8 0-8-8z" fill="#f5ead9" stroke="#cfac80"/>
+</g>
+<g fill="none" stroke-width="2.5" marker-end="url(#arrow)">
+  <path d="M196 201h27" stroke="#2a6459"/>
+  <path d="M406 201h27" stroke="#2a6459"/>
+  <path d="M642 201h27" stroke="#2a6459"/>
+  <path d="M196 399h27" stroke="#87552c"/>
+  <path d="M406 399h27" stroke="#87552c"/>
+  <path d="M642 399h27" stroke="#87552c"/>
+</g>
+<g text-anchor="middle" font-size="17">
+  <text x="113" y="195" font-weight="700">Glucose rises</text><text x="113" y="220">e.g. after a meal</text>
+  <text x="315" y="195">Pancreas releases</text><text x="315" y="220" font-weight="700">insulin</text>
+  <text x="538" y="183">Cells take up glucose.</text><text x="538" y="208">Liver stores glucose</text><text x="538" y="233">as <tspan font-weight="700">glycogen</tspan>.</text>
+  <text x="760" y="192" font-weight="700">Glucose falls</text><text x="760" y="220">towards normal</text>
+  <text x="113" y="393" font-weight="700">Glucose falls</text><text x="113" y="418">between meals</text>
+  <text x="315" y="393">Pancreas releases</text><text x="315" y="418" font-weight="700">glucagon</text>
+  <text x="538" y="380">Liver breaks down</text><text x="538" y="405"><tspan font-weight="700">glycogen</tspan> and releases</text><text x="538" y="430">glucose into blood.</text>
+  <text x="760" y="390" font-weight="700">Glucose rises</text><text x="760" y="418">towards normal</text>
+</g>
+<text x="38" y="514" font-size="17"><tspan font-weight="700">Negative feedback</tspan> reverses the departure from the normal range.</text>
+
+</g>
+</svg>

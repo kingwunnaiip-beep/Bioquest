@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="424" viewBox="0 0 820 424" role="img" aria-labelledby="title description">
+  <title id="title">Root hair cell</title>
+  <desc id="description">The root hair is a long extension of a root epidermal cell. It increases surface area for absorption of water and mineral ions from the soil.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#307b94"/>
+    </marker>
+  </defs>
+  <rect width="820" height="424" rx="18" fill="#f5fbf5"/>
+  <g font-family="Arial, sans-serif" fill="#163b33">
+    <text x="410" y="50" text-anchor="middle" font-size="34" font-weight="700">Root hair cell</text>
+    <path d="M149 160Q149 138 172 138H348Q379 138 386 170Q388 180 412 181H648
+             C690 181 690 220 648 220H412Q390 220 387 234Q380 278 348 278H171Q149 278 149 255Z"
+          fill="#a8d7af" stroke="#277463" stroke-width="6"/>
+    <path d="M167 169Q167 155 181 155H344Q366 155 370 185Q373 198 411 198H636Q645 201 636 205H413
+             Q377 205 371 224Q366 260 344 260H181Q167 260 167 247Z"
+          fill="#c5e6c9" stroke="#4d8e76" stroke-width="2"/>
+    <path d="M258 191Q258 167 279 167H339Q353 167 357 190Q359 202 379 208
+             Q361 213 356 231Q351 249 339 249H277Q257 249 258 230Z"
+          fill="#edf9ed" stroke="#7ead92" stroke-width="2"/>
+    <ellipse cx="210" cy="222" rx="27" ry="22" fill="#8ba7ce" stroke="#385e8c" stroke-width="2"/>
+    <path d="M223 223 280 304M284 181 322 120M580 181 584 123M152 233 95 298"
+          fill="none" stroke="#446a5c" stroke-width="2"/>
+    <g font-size="22">
+      <text x="282" y="326">Nucleus</text>
+      <text x="282" y="111">Large vacuole</text>
+      <text x="505" y="111">Long root hair</text>
+      <text x="41" y="322">Cell wall</text>
+      <text x="519" y="294" fill="#28687d">From the soil</text>
+    </g>
+    <path d="M547 272v-40m65 40v-40m61 40v-49"
+          fill="none" stroke="#307b94" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="39" y="352" width="742" height="52" rx="10" fill="#e3f0e7"/>
+    <text x="410" y="385" text-anchor="middle" font-size="21">The extension increases surface area for water and mineral ion uptake.</text>
+  </g>
+</svg>

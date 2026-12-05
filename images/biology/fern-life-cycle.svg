@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="480" viewBox="0 0 820 480" role="img" aria-labelledby="title description">
+  <title id="title">Fern life cycle</title>
+  <desc id="description">A mature diploid fern releases haploid spores made by meiosis. A spore grows into a small haploid gametophyte. Fertilisation on the gametophyte makes a diploid zygote, which grows into a fern.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#277463"/>
+    </marker>
+  </defs>
+  <rect width="820" height="480" rx="18" fill="#f5fbf5"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#163b33">
+    <text x="410" y="51" font-size="34" font-weight="700">Fern life cycle</text>
+    <g fill="#e2f2e7" stroke="#aacdbb" stroke-width="2">
+      <rect x="48" y="95" width="237" height="128" rx="16"/>
+      <rect x="535" y="95" width="237" height="128" rx="16"/>
+      <rect x="48" y="292" width="237" height="128" rx="16"/>
+      <rect x="535" y="292" width="237" height="128" rx="16"/>
+    </g>
+    <g fill="none" stroke="#277463" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M293 151H526"/>
+      <path d="M653 231V284"/>
+      <path d="M526 349H293"/>
+      <path d="M166 284V231"/>
+    </g>
+    <g font-size="19">
+      <text x="410" y="137">Meiosis in sporangia</text>
+      <text x="740" y="263">Germination</text>
+      <text x="410" y="335">Fertilisation</text>
+      <text x="88" y="263">Growth</text>
+    </g>
+    <path d="M146 164Q149 137 181 111M151 150Q131 140 131 131Q146 133 156 143M160 139Q153 126 156 120Q169 123 168 133M158 141Q176 137 190 144Q180 151 154 149M168 130Q187 124 196 129Q185 138 167 138"
+          fill="none" stroke="#277463" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#a36c32" stroke="#744926" stroke-width="2">
+      <circle cx="631" cy="131" r="8"/><circle cx="655" cy="126" r="8"/>
+      <circle cx="675" cy="139" r="8"/><circle cx="649" cy="149" r="8"/>
+    </g>
+    <path d="M653 349C629 337 617 326 624 313C630 303 643 304 653 315C663 304 676 303 682 313C689 326 677 337 653 349Z"
+          fill="#7dbb91" stroke="#277463" stroke-width="2"/>
+    <path d="M166 346V316M166 326Q143 325 145 307Q164 308 166 326ZM166 330Q170 312 188 311Q191 329 166 330Z"
+          fill="#7dbb91" stroke="#277463" stroke-width="3"/>
+    <g font-size="22" font-weight="700">
+      <text x="166" y="185">Mature fern</text>
+      <text x="653" y="185">Spores</text>
+      <text x="166" y="375">Zygote and young fern</text>
+      <text x="653" y="375">Gametophyte</text>
+    </g>
+    <g font-size="18">
+      <text x="166" y="209">Diploid sporophyte</text>
+      <text x="653" y="209">Haploid</text>
+      <text x="166" y="399">Diploid</text>
+      <text x="653" y="399">Haploid, makes gametes</text>
+      <text x="410" y="454">Ferns reproduce using spores rather than seeds.</text>
+    </g>
+  </g>
+</svg>

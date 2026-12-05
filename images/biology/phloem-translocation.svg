@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="457" viewBox="0 0 820 457" role="img" aria-labelledby="title description">
+  <title id="title">Phloem translocation from source to sink</title>
+  <desc id="description">In summer, a mature leaf acts as a source and exports sucrose to a tuber acting as a sink. In early spring, the tuber acts as a source and a growing bud acts as a sink. The phloem direction depends on the source and sink locations.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#a45130"/>
+    </marker>
+  </defs>
+  <rect width="820" height="457" rx="18" fill="#f5fbf5"/>
+  <g font-family="Arial, sans-serif" fill="#163b33">
+    <text x="410" y="48" text-anchor="middle" font-size="34" font-weight="700">From source to sink</text>
+    <rect x="32" y="77" width="370" height="317" rx="16" fill="#e7f3e6" stroke="#accdb5" stroke-width="2"/>
+    <rect x="418" y="77" width="370" height="317" rx="16" fill="#e7f3e6" stroke="#accdb5" stroke-width="2"/>
+    <g font-size="25" font-weight="700" text-anchor="middle">
+      <text x="217" y="120">Summer</text><text x="603" y="120">Early spring</text>
+    </g>
+    <path d="M135 320V165M521 320V165" stroke="#277463" stroke-width="6"/>
+    <path d="M135 180Q84 173 87 145Q104 130 135 171M521 175Q496 152 514 139Q538 142 521 175Z"
+          stroke="#277463" stroke-width="3" fill="#8dc29a"/>
+    <path d="M135 320q-55-23-57 13q0 25 27 26q32 1 35-26Z
+             M521 320q-55-23-57 13q0 25 27 26q32 1 35-26Z"
+          stroke="#8e5d40" stroke-width="3" fill="#e4bd89"/>
+    <path d="M165 198V305M551 305V198" fill="none" stroke="#a45130" stroke-width="4" marker-end="url(#arrow)"/>
+    <g font-size="22" font-weight="700">
+      <text x="194" y="155">Source</text><text x="194" y="317">Sink</text>
+      <text x="580" y="155">Sink</text><text x="580" y="317">Source</text>
+    </g>
+    <g font-size="19">
+      <text x="194" y="182">Mature leaf exports</text><text x="194" y="205">sucrose.</text>
+      <text x="194" y="344">Tuber receives sugar</text><text x="194" y="367">for storage.</text>
+      <text x="580" y="182">Growing bud receives</text><text x="580" y="205">sucrose.</text>
+      <text x="580" y="344">Tuber exports sugar</text><text x="580" y="367">from its reserves.</text>
+      <text x="410" y="431" text-anchor="middle">Direction through phloem depends on the locations of sources and sinks.</text>
+    </g>
+  </g>
+</svg>

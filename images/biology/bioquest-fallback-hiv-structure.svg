@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" role="img" aria-labelledby="title desc">
+  <title id="title">HIV is an enveloped virus</title>
+  <desc id="desc">Simplified cutaway of an HIV particle showing its outer lipid envelope, an inner protein coat and RNA genetic material.</desc>
+  <rect width="740" height="470" rx="18" fill="#fbf9f1"/>
+  <text x="36" y="54" font-family="system-ui, sans-serif" font-size="29" font-weight="700" fill="#1d453b">HIV is an enveloped virus</text>
+  <circle cx="246" cy="248" r="132" fill="#dbece5" stroke="#326c61" stroke-width="12"/>
+  <circle cx="246" cy="248" r="120" fill="#eef3e8" stroke="#688d80" stroke-width="2.5"/>
+  <path d="M177 184 Q248 151 317 184 L269 324 Q249 349 228 326 Z" fill="#e3cee8" stroke="#72538b" stroke-width="4"/>
+  <path d="M230 208 C263 186 275 223 245 229 C218 237 232 256 258 246 C280 239 285 264 265 272 C243 278 232 282 243 295" fill="none" stroke="#824857" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke="#39594e" stroke-width="2">
+    <path d="M347 163 L395 149 H433"/>
+    <path d="M299 235 H433"/>
+    <path d="M264 269 L373 320 H433"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#183c33" font-size="20">
+    <text x="448" y="156">Lipid envelope</text>
+    <text x="448" y="242">Protein coat</text>
+    <text x="448" y="326">Genetic material (RNA)</text>
+    <text x="39" y="432" font-size="15">Simplified view, not to scale</text>
+  </g>
+</svg>

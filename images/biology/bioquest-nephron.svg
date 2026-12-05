@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="595" viewBox="0 0 880 595" role="img" aria-labelledby="title desc">
+<title id="title">Filtration and reabsorption in a nephron</title>
+<desc id="desc">The glomerulus filters small molecules into Bowman’s capsule. A tubule reabsorbs glucose, some salts and water into surrounding capillaries. The fluid left goes towards the collecting duct.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path fill="#31564b" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<rect width="880" height="595" fill="#f5f7f1"/>
+<g font-family="system-ui, sans-serif" fill="#183a31">
+<text x="38" y="53" font-size="29" font-weight="700">Filtration and reabsorption in a nephron</text>
+
+<path d="M38 80h804" stroke="#c4d4c8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M146 199q-15 65 25 94 27 18 60 0l7-5q37-16 62-4 21 9 40 4 23-5 45 3 25 12 45 6 26-7 42 2 7 6 6 19v92q0 36 29 36t28-36v-87q0-29 26-29h51q28 0 41 19t37 16h26" stroke="#87b8a2" stroke-width="28"/>
+  <path d="M146 199q-15 65 25 94 27 18 60 0l7-5q37-16 62-4 21 9 40 4 23-5 45 3 25 12 45 6 26-7 42 2 7 6 6 19v92q0 36 29 36t28-36v-87q0-29 26-29h51q28 0 41 19t37 16h26" stroke="#dbece3" stroke-width="20"/>
+  <path d="M716 268v204" stroke="#87b8a2" stroke-width="28"/>
+  <path d="M716 268v204" stroke="#dbece3" stroke-width="20"/>
+  <path d="M76 195h76c0-29 46-42 57-24 8 16-39 36-41 53-3 20 39 18 49-2 8-20-25-38-27-18-4 24 41 39 46 8 3-24-19-34-10-45 15-19 39 20 62 18" stroke="#b76668" stroke-width="7"/>
+  <path d="M288 185q36 10 51 27 13 15 38 4 21-10 37 3 17 15 38 1 19-14 36-1 13 13 34 7 24-8 56 8 27 15 50 14h59" stroke="#b76668" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M180 242v29" stroke="#526a9c" stroke-width="2.8" marker-end="url(#arrow)"/>
+  <path d="M214 239l5 25" stroke="#526a9c" stroke-width="2.8" marker-end="url(#arrow)"/>
+  <path d="M329 272v-49" stroke="#34765b" stroke-width="2.7" marker-end="url(#arrow)"/>
+  <path d="M411 284v-49" stroke="#34765b" stroke-width="2.7" marker-end="url(#arrow)"/>
+  <path d="M517 274v-40" stroke="#34765b" stroke-width="2.7" marker-end="url(#arrow)"/>
+  <path d="M253 287h47" stroke="#477966" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M691 329h21" stroke="#477966" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M716 408v53" stroke="#477966" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M208 153v14M126 300l43-13M659 361l51-13" stroke="#546b62" stroke-width="1.5"/>
+</g>
+<g font-size="16" font-weight="650">
+  <text x="57" y="171">Blood in</text>
+  <text x="162" y="146">Glomerulus</text>
+  <text x="300" y="133">Glucose, some salts and water</text>
+  <text x="315" y="156">return to blood in capillaries.</text>
+  <text x="615" y="221">Blood out</text>
+  <text x="48" y="324">Bowman’s capsule</text>
+  <text x="269" y="346">Renal tubule</text>
+  <text x="585" y="382">Collecting duct</text>
+  <text x="614" y="498">Towards renal pelvis</text>
+</g>
+<g fill="#3f5585" font-size="16" font-weight="650">
+  <text x="48" y="393">Filtration</text>
+  <text x="48" y="421" font-size="15" font-weight="400">Small molecules enter the capsule.</text>
+  <text x="48" y="445" font-size="15" font-weight="400">Blood cells and large proteins stay in blood.</text>
+</g>
+<path d="M38 515h804" stroke="#c4d4c8"/>
+<text x="38" y="550" font-size="16">The remaining fluid contains urea, excess salts and water. The diagram is simplified.</text>
+
+</g>
+</svg>

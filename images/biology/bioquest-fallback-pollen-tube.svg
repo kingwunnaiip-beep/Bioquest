@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 490" width="740" height="490" role="img" aria-labelledby="title desc">
+  <title id="title">Pollen tube growth</title>
+  <desc id="desc">A pollen grain on the stigma grows a tube down the style and into an ovule through its micropyle. The male nucleus travels down the tube.</desc>
+  <rect width="740" height="490" rx="18" fill="#fbf9f1"/>
+  <text x="36" y="50" fill="#1d453b" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Pollen tube growth</text>
+  <path d="M216 134 Q192 124 192 107 Q192 94 216 96 Q232 97 252 111 Q274 95 292 96 Q313 94 313 107 Q313 124 288 134 L279 284 C279 309 324 309 336 348 C346 395 309 428 251 428 C193 428 158 395 167 348 C179 309 224 309 224 284 Z" fill="#e1eddd" stroke="#2f6457" stroke-width="3"/>
+  <path d="M221 130 Q249 143 284 130 M223 313 Q250 300 285 313" fill="none" stroke="#8ba59a" stroke-width="2"/>
+  <path d="M217 369 C216 354 232 341 254 342 C285 342 303 361 296 380 C288 401 263 408 240 399 C226 394 216 383 217 373" fill="#f7d89c" stroke="#966733" stroke-width="2.5"/>
+  <ellipse cx="264" cy="375" rx="17" ry="12" fill="#fef1c9" stroke="#966733" stroke-width="2"/>
+  <path d="M249 107 C253 140 251 192 249 241 C247 282 247 311 229 328 C217 342 206 352 218 370 C225 378 235 378 246 375" fill="none" stroke="#754386" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="248" cy="102" r="12" fill="#c584c5" stroke="#673578" stroke-width="2.5"/>
+  <circle cx="248" cy="102" r="3.2" fill="#673578"/>
+  <circle cx="247.5" cy="274" r="5.5" fill="#562367" stroke="#fbf9f1" stroke-width="1.5"/>
+  <g fill="none" stroke="#4a645d" stroke-width="1.8">
+    <path d="M261 102 H382"/>
+    <path d="M297 121 L333 138 H382"/>
+    <path d="M279 177 H382"/>
+    <path d="M252 222 H382"/>
+    <path d="M253 274 H382"/>
+    <path d="M327 332 H382"/>
+    <path d="M282 392 H382"/>
+    <path d="M219 371 L191 421 L168 437 H100"/>
+  </g>
+  <g fill="#183c33" font-family="system-ui, sans-serif" font-size="20">
+    <text x="396" y="109">Pollen grain</text>
+    <text x="396" y="145">Stigma</text>
+    <text x="396" y="184">Style</text>
+    <text x="396" y="229">Pollen tube</text>
+    <text x="396" y="281">Male nucleus</text>
+    <text x="396" y="339">Ovary</text>
+    <text x="396" y="399">Ovule</text>
+    <text x="39" y="463" font-size="18">Micropyle</text>
+  </g>
+</svg>

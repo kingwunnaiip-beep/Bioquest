@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-labelledby="title description">
+  <title id="title">Bubble potometer</title>
+  <desc id="description">A leafy shoot takes water from sealed water-filled tubing. An air bubble in the graduated capillary moves towards the shoot. Tracking its distance over a known time gives a measure of water uptake. A reservoir with a tap resets the bubble.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#216c89"/>
+    </marker>
+  </defs>
+  <rect width="820" height="460" rx="18" fill="#f5fbf5"/>
+  <g font-family="Arial, sans-serif" fill="#163b33">
+    <text x="410" y="50" text-anchor="middle" font-size="34" font-weight="700">Bubble potometer</text>
+    <path d="M160 245v27q0 22 24 22h503q24 0 24 24v34M348 294V192" fill="none" stroke="#45798a" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M160 245v27q0 22 24 22h503q24 0 24 24v34M348 294V192" fill="none" stroke="#aaddeb" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M313 123h70v51q0 17-17 17h-36q-17 0-17-17Z" fill="#e0f3f8" stroke="#45798a" stroke-width="2.5"/>
+    <path d="M316 155h64v19q0 14-14 14h-36q-14 0-14-14Z" fill="#aaddeb"/>
+    <path d="M334 225h29" stroke="#425d66" stroke-width="7" stroke-linecap="round"/>
+    <path d="M160 245V104M160 157Q129 130 106 134Q114 157 160 163M160 132Q182 98 211 100Q206 130 160 139M160 195Q135 171 111 171Q113 194 160 202M160 179Q187 148 212 152Q206 182 160 188Z"
+          fill="#a0d0ab" stroke="#2b7e57" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="145" y="232" width="30" height="16" rx="4" fill="#9a6440"/>
+    <path d="M673 340v34h77v-34" fill="#e2f1f4" stroke="#45798a" stroke-width="2.5"/>
+    <path d="M675 353h73v19h-73Z" fill="#aaddeb"/>
+    <ellipse cx="566" cy="294" rx="13" ry="6" fill="#fff" stroke="#45798a" stroke-width="1.7"/>
+    <path d="M390 284V268m15 16v-10m15 10v-10m15 10v-10m15 10v-16m15 16v-10m15 10v-10m15 10v-10m15 10v-16m15 16v-10m15 10v-10m15 10v-10m15 10v-16m15 16v-10m15 10v-10m15 10v-10m15 10v-16"
+          fill="none" stroke="#45798a" stroke-width="2"/>
+    <path d="M586 331H442" fill="none" stroke="#216c89" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M108 197 130 234h15M383 146h17M362 226h42M566 286v-42h30"
+          fill="none" stroke="#537067" stroke-width="2"/>
+    <g font-size="20">
+      <text x="53" y="109">Leafy shoot</text>
+      <text x="35" y="190">Airtight seal</text>
+      <text x="406" y="153">Water reservoir</text>
+      <text x="410" y="233">Tap</text>
+      <text x="602" y="251">Air bubble</text>
+      <text x="513" y="360" text-anchor="middle">Direction of bubble movement</text>
+    </g>
+    <rect x="39" y="389" width="742" height="47" rx="9" fill="#e2f1e5"/>
+    <text x="410" y="419" text-anchor="middle" font-size="20">Water uptake estimates transpiration.</text>
+  </g>
+</svg>

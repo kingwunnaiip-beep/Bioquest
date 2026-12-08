@@ -338,6 +338,44 @@ function save(immediate=false){
   else persistNow();
  },90);
 }
+function plainObject(value){return !!value&&typeof value==='object'&&!Array.isArray(value);}
+function validBackup(backup){
+ if(!plainObject(backup)||backup.format!=='bioquest-progress'||backup.version!==25||!plainObject(backup.state))return false;
+ const saved=backup.state;
+ if(!Number.isFinite(saved.xp)||saved.xp<0||!Number.isInteger(saved.activeChapter)||!CHAPTERS.some(c=>c.n===saved.activeChapter))return false;
+ if(!['progress','mistakes','skipHistory','days','reflections','boss'].every(key=>plainObject(saved[key])))return false;
+ if(typeof saved.sound!=='boolean'||typeof saved.focusMode!=='boolean'||typeof saved.examAutoSubmit!=='boolean'||typeof saved.sidePanel!=='boolean')return false;
+ if(!['dark','light'].includes(saved.theme)||!Number.isFinite(saved.fontScale))return false;
+ if(backup.session===null)return true;
+ return plainObject(backup.session)&&Array.isArray(backup.session.queue)&&backup.session.queue.length>0&&backup.session.queue.every(id=>typeof id==='string'&&qById(id))&&Number.isInteger(backup.session.index)&&backup.session.index>=0&&backup.session.index<backup.session.queue.length;
+}
+function downloadBackup(){
+ persistNow();
+ const backup={format:'bioquest-progress',version:25,exportedAt:new Date().toISOString(),state,session:S&&!S.finished?S:resume};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(backup,null,2)],{type:'application/json'})),link=document.createElement('a');
+ link.href=url;link.download=`bioquest-progress-${new Date().toISOString().slice(0,10)}.json`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ toast('Progress backup downloaded.');
+}
+function resetProgress(){
+ if(!window.confirm('Reset all BioQuest progress and settings on this device? This cannot be undone.'))return;
+ state={...baseState,progress:{},mistakes:{},skipHistory:{},boss:{},days:{},reflections:{}};
+ S=null;resume=null;view='home';noteTopic=currentTopics()[0].id;settingsOpen=false;chaptersOpen=false;
+ try{for(const key of [DBKEY,...LEGACY_KEYS])localStorage.removeItem(key);storageOK=true;}catch{storageOK=false;}
+ save(true);render(true);toast(storageOK?'Progress reset on this device.':'Progress reset for this session, but browser storage is unavailable.');
+}
+async function restoreBackupFile(file){
+ try{
+  if(file.size>10*1024*1024)throw new Error('This backup file is too large.');
+  const backup=JSON.parse(await file.text());
+  if(!validBackup(backup))throw new Error('This is not a valid BioQuest progress backup for this version.');
+  if(!window.confirm('Restore this backup? It will replace the progress currently saved in this browser.'))return;
+  state={...baseState,...backup.state};
+  state.fontScale=Math.max(80,Math.min(200,Math.round(Number(state.fontScale)||100)));
+  state.boss={...backup.state.boss};
+  S=null;resume=backup.session;view='home';noteTopic=currentTopics()[0].id;settingsOpen=false;chaptersOpen=false;
+  save(true);render(true);toast(storageOK?'Progress backup restored.':'Backup loaded for this session, but browser storage is unavailable.');
+ }catch(error){toast(error instanceof Error?error.message:'Could not read the selected backup file.');}
+}
 function toast(msg){const t=$('#toast');if(!t)return;t.textContent=msg;t.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('visible'),2600);}
 function sound(kind){if(!state.sound)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();const frequencies=kind==='success'?[523.25,659.25,783.99]:kind==='finish'?[392,523.25,659.25,783.99]:kind==='retry'?[293.66,261.63]:[440];frequencies.forEach((f,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain(),at=audioCtx.currentTime+i*.09;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(.055,at+.012);g.gain.exponentialRampToValueAtTime(.001,at+.22);o.connect(g);g.connect(audioCtx.destination);o.start(at);o.stop(at+.24);});}catch{state.sound=false;save();toast('Sound is unavailable in this browser.');}}
 let lastHoverTone=0;
@@ -348,7 +386,7 @@ function hoverSound(){
 }
 function celebrate(){if(state.focusMode||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;document.querySelector('.celebration-layer')?.remove();const layer=document.createElement('div');layer.className='celebration-layer';layer.setAttribute('aria-hidden','true');const points=[[0,-235,18],[86,-204,48],[160,-145,82],[218,-58,112],[218,55,146],[162,142,178],[82,201,214],[0,228,250],[-84,202,286],[-164,145,314],[-222,58,338],[-218,-56,24],[-158,-148,56],[-78,-205,92],[42,-152,125],[-42,-146,238],[126,-18,174],[-128,20,305],[72,92,212],[-75,96,282],[0,-80,45],[108,76,160],[-110,-82,328],[12,126,238]];points.forEach(([x,y,r],i)=>{const sp=document.createElement('span');sp.className='celebration-spark';sp.textContent=i%4===0?'✦':i%4===1?'✧':i%4===2?'⋆':'·';sp.style.setProperty('--x',x+'px');sp.style.setProperty('--y',y+'px');sp.style.setProperty('--r',r+'deg');sp.style.animationDelay=(i%5)*.018+'s';layer.append(sp);});document.body.append(layer);setTimeout(()=>layer.remove(),850);}
 function stat(value,label,icon){return `<div class="stat"><span class="stat-icon" aria-hidden="true">${icon}</span><div><strong>${value}</strong><p>${label}</p></div></div>`;}
-function settingsPanel(){if(!settingsOpen)return '';const light=state.theme==='light',scale=Math.max(80,Math.min(200,Number(state.fontScale)||100));return `<div class="settings-panel" role="dialog" aria-label="Settings"><div class="settings-title"><strong>Studio settings</strong></div><div class="setting-row"><div class="setting-copy"><span>Theme</span><small>Adaptive contrast in glass light / dark mode</small></div><button class="glass-switch ${light?'on':''}" data-action="theme" role="switch" aria-checked="${light}" aria-label="Use light theme"><span>Dark</span><span>Light</span></button></div><div class="setting-row"><div class="setting-copy"><span>Text size</span><small>Continuous accessibility scale · 80–200%</small></div><div class="font-range-wrap"><input class="font-range" type="range" min="80" max="200" step="5" value="${scale}" data-input="fontRange" aria-label="Text size ${scale} percent"><output class="font-value" id="font-value">${scale}%</output></div></div><div class="setting-row"><div class="setting-copy"><span>Sound</span><small>Reward tones and feedback</small></div><button class="glass-switch ${state.sound?'on':''}" data-action="sound" role="switch" aria-checked="${state.sound}" aria-label="Sound effects"><span>Off</span><span>On</span></button></div><div class="setting-row"><div class="setting-copy"><span>Focus mode</span><small>Stops decorative motion and hover tones while keeping learning feedback</small></div><button class="glass-switch ${state.focusMode?'on':''}" data-action="focusMode" role="switch" aria-checked="${state.focusMode}" aria-label="Focus mode"><span>Off</span><span>On</span></button></div><div class="setting-row"><div class="setting-copy"><span>Exam timer</span><small>${state.examAutoSubmit?'Lock answers and move to review at 00:00':'Show time reached at 00:00 and let practice continue'}</small></div><button class="glass-switch ${state.examAutoSubmit?'on':''}" data-action="examAutoSubmit" role="switch" aria-checked="${state.examAutoSubmit}" aria-label="Auto-submit exam practice at zero"><span>Soft</span><span>Lock</span></button></div></div>`;}
+function settingsPanel(){if(!settingsOpen)return '';const light=state.theme==='light',scale=Math.max(80,Math.min(200,Number(state.fontScale)||100));return `<div class="settings-panel" role="dialog" aria-label="Settings"><div class="settings-title"><strong>Studio settings</strong></div><div class="setting-row"><div class="setting-copy"><span>Theme</span><small>Adaptive contrast in glass light / dark mode</small></div><button class="glass-switch ${light?'on':''}" data-action="theme" role="switch" aria-checked="${light}" aria-label="Use light theme"><span>Dark</span><span>Light</span></button></div><div class="setting-row"><div class="setting-copy"><span>Text size</span><small>Continuous accessibility scale · 80–200%</small></div><div class="font-range-wrap"><input class="font-range" type="range" min="80" max="200" step="5" value="${scale}" data-input="fontRange" aria-label="Text size ${scale} percent"><output class="font-value" id="font-value">${scale}%</output></div></div><div class="setting-row"><div class="setting-copy"><span>Sound</span><small>Reward tones and feedback</small></div><button class="glass-switch ${state.sound?'on':''}" data-action="sound" role="switch" aria-checked="${state.sound}" aria-label="Sound effects"><span>Off</span><span>On</span></button></div><div class="setting-row"><div class="setting-copy"><span>Focus mode</span><small>Stops decorative motion and hover tones while keeping learning feedback</small></div><button class="glass-switch ${state.focusMode?'on':''}" data-action="focusMode" role="switch" aria-checked="${state.focusMode}" aria-label="Focus mode"><span>Off</span><span>On</span></button></div><div class="setting-row"><div class="setting-copy"><span>Exam timer</span><small>${state.examAutoSubmit?'Lock answers and move to review at 00:00':'Show time reached at 00:00 and let practice continue'}</small></div><button class="glass-switch ${state.examAutoSubmit?'on':''}" data-action="examAutoSubmit" role="switch" aria-checked="${state.examAutoSubmit}" aria-label="Auto-submit exam practice at zero"><span>Soft</span><span>Lock</span></button></div><div class="setting-row"><div class="setting-copy"><span>Progress backup</span><small>Download a copy to keep or move to another browser.</small></div><button class="btn" data-action="downloadBackup">Download</button></div><div class="setting-row"><div class="setting-copy"><span>Restore progress</span><small>Load a BioQuest backup from this device.</small></div><button class="btn" data-action="restoreBackup">Choose file</button><input id="backup-import" type="file" accept=".json,application/json" hidden></div><div class="setting-row"><div class="setting-copy"><span>Reset progress</span><small>Clear saved progress and start over.</small></div><button class="btn reset-progress-button" data-action="resetProgress">Reset</button></div></div>`;}
 function chapterPicker(){const info=chapterInfo();return `<div class="chapter-picker ${chaptersOpen?'open':''}"><button class="chapter-picker-btn" data-action="chapters" aria-expanded="${chaptersOpen}" aria-haspopup="menu" aria-controls="chapter-flyout"><span class="chapter-picker-num">${info.num}</span><span class="chapter-picker-copy"><small>CHAPTER SELECTION</small><strong>${esc(info.title)}</strong></span><span class="chapter-picker-chevron" aria-hidden="true">›</span></button></div>`;}
 function chapterFlyout(){if(!chaptersOpen)return '';return `<div id="chapter-flyout" class="chapter-dropdown chapter-flyout" role="menu" aria-label="Choose a chapter">${CHAPTERS.map(c=>`<button class="chapter-option ${state.activeChapter===c.n?'active':''}" data-action="chapter" data-chapter="${c.n}" role="menuitemradio" aria-checked="${state.activeChapter===c.n}"><span class="chapter-picker-num">${c.num}</span><strong>Chapter ${c.num} · ${esc(c.title)}</strong><span class="chapter-option-check">${state.activeChapter===c.n?'✓':''}</span></button>`).join('')}</div>`;}
 function focusChapterFlyout(){const items=$$('.chapter-option');if(!items.length)return;(items.find(x=>x.classList.contains('active'))||items[0]).focus({preventScroll:true});}
@@ -413,6 +451,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');
  if(a==='nav'){go(b.dataset.view);return;}
  if(a==='review'){go('review');return;}
  if(a==='about'){dialog('about');return;}
+ if(a==='downloadBackup'){downloadBackup();return;}
+ if(a==='restoreBackup'){$('#backup-import')?.click();return;}
+ if(a==='resetProgress'){resetProgress();return;}
  if(a==='notes'||a==='noteTab'||a==='nextNote'){noteTopic=b.dataset.topic;go('notes');return;}
  if(a==='nextSection'){const t=topicById(b.dataset.topic);if(t)requestStart(()=>start(questionsForTopic(t.id).map(q=>q.id),t.short,'mission',t.id));return;}
  if(a==='refresh'){render();toast('Review schedule refreshed.');return;}
@@ -448,6 +489,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');
  if(a==='keyreset'){S.node='start';S.path=[];S.answer=null;save();render();}
 });
 document.addEventListener('input',e=>{const el=e.target,kind=el.dataset.input;if(kind==='fontRange'){state.fontScale=Math.max(80,Math.min(200,Number(el.value)||100));applyPrefs();const out=$('#font-value');if(out)out.textContent=state.fontScale+'%';save();return;}if(!kind||!S||S.checked)return;const i=Number(el.dataset.index);if(kind==='fill'||kind==='written')S.answer=el.value;else if(kind==='matrix')S.answer[i]=el.value==='true';else if(kind==='match')S.answer[i]=el.value;else if(kind==='rubric')S.self=el.checked?[...new Set([...S.self,i])]:S.self.filter(n=>n!==i);save();const b=$('#check');if(b)b.disabled=!readyForSubmit(qById(S.queue[S.index]));});
+document.addEventListener('change',e=>{const input=e.target;if(input.id!=='backup-import')return;const file=input.files?.[0];if(file)restoreBackupFile(file);input.value='';});
 document.addEventListener('keydown',e=>{
  if(view==='quiz'&&!S?.checked&&qById(S?.queue[S?.index])?.type==='drag'&&Number.isInteger(S.dragSelected)&&(e.key==='Backspace'||e.key==='Delete')){e.preventDefault();delete S.answer[S.dragSelected];const index=S.dragSelected;S.dragSelected=null;save();render();document.querySelector(`[data-action="dragPick"][data-index="${index}"]`)?.focus({preventScroll:true});return;}
  if(chaptersOpen&&e.target.matches('.chapter-option')){const items=$$('.chapter-option'),i=items.indexOf(e.target);if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const nextI=e.key==='Home'?0:e.key==='End'?items.length-1:e.key==='ArrowDown'?(i+1)%items.length:(i-1+items.length)%items.length;items[nextI]?.focus({preventScroll:false});return;}if(e.key==='Escape'){e.preventDefault();chaptersOpen=false;render();requestAnimationFrame(()=>$('.chapter-picker-btn')?.focus({preventScroll:true}));return;}}
